@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="Foreclock privacy policy" data-title-fr="Foreclock : politique de confidentialité">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foreclock privacy policy</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='8 8 92 92'%3E%3Cdefs%3E%3ClinearGradient id='f' gradientUnits='userSpaceOnUse' x1='20' y1='0' x2='88' y2='108'%3E%3Cstop offset='0' stop-color='%231B2346'/%3E%3Cstop offset='1' stop-color='%2307080F'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='108' height='108' fill='url(%23f)'/%3E%3Cpath fill='%239DB2FF' d='M37,66.44A21.5,21.5 0 1,1 74.22,46.42A40.83,40.83 0 0,1 70.21,52.05A16.5,16.5 0 1,0 43.91,66.21A40.83,40.83 0 0,1 37,66.44Z'/%3E%3Cpath fill='none' stroke='%23FFFFFF' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round' d='M44.74,52.95L53.74,52.95L53.74,39.45'/%3E%3Cpath fill='%23FFFFFF' d='M50.14,52.95a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z'/%3E%3Cpath fill='%23F2F4FF' d='M27.24,67.45A31.41,31.41 0 0,0 80.24,39.45A43.43,43.43 0 0,1 27.24,67.45Z'/%3E%3C/svg%3E">
+<meta name="claude:search" content="Privacy policy of Foreclock, an Android lock screen design app, in English or French. It explains that photos are processed and stored on the device, that the app has no internet permission, what Google's ML Kit may report, which device signals are read, and how data is deleted. A plain dark legal page.">
+<meta name="theme-color" content="#09090B">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="8 8 92 92" aria-hidden="true"><defs><linearGradient id="ga" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="88" y2="108"><stop offset="0" stop-color="#1B2346"/><stop offset="1" stop-color="#07080F"/></linearGradient></defs><rect width="108" height="108" fill="url(#ga)"/><path fill="#9DB2FF" d="M37,66.44A21.5,21.5 0 1,1 74.22,46.42A40.83,40.83 0 0,1 70.21,52.05A16.5,16.5 0 1,0 43.91,66.21A40.83,40.83 0 0,1 37,66.44Z"/><path fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" d="M44.74,52.95L53.74,52.95L53.74,39.45"/><path fill="#FFFFFF" d="M50.14,52.95a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/><path fill="#F2F4FF" d="M27.24,67.45A31.41,31.41 0 0,0 80.24,39.45A43.43,43.43 0 0,1 27.24,67.45Z"/></svg>
+      Foreclock
+    </a>
+    <button id="lang" type="button">Français</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="doc" lang="en">
+    <h1>Privacy policy</h1>
+    <p class="dim">Foreclock for Android · Effective 14 December 2026</p>
+    <p class="summary">In short: Foreclock does not collect your personal data. Your photos are processed and stored only on your device, the app has no internet permission, and there is no account, advertising or analytics. The one exception is Google’s ML Kit, described below, which Google may use to report diagnostics.</p>
+
+    <h2>Who is responsible</h2>
+    <p>Foreclock is published on Google Play by its developer. For any question about this policy or your data, write to <a href="mailto:delprudence.dev@gmail.com">delprudence.dev@gmail.com</a>.</p>
+
+    <h2>Photos you choose</h2>
+    <ul>
+      <li>You pick photos with Android’s system photo picker. Foreclock receives only the photos you select and cannot see the rest of your gallery.</li>
+      <li>For each design, Foreclock keeps on your device a copy of the photo reduced to at most 2560 pixels, the outline of the subject, a version of the background without the subject, and your settings. They sit in the app’s private storage, which other apps cannot read.</li>
+      <li>Foreclock never uploads these files. They are deleted when you delete the design, clear the app’s data or uninstall Foreclock.</li>
+      <li>Foreclock’s data is excluded from Android cloud backups and device-to-device transfers.</li>
+    </ul>
+
+    <h2>Subject detection with Google ML Kit</h2>
+    <ul>
+      <li>To find the subject of a photo, Foreclock uses Google ML Kit on your device: a people model built into the app and, when Google Play services is available, a people, pets and objects model that Google Play services downloads and provides. The analysis runs on your device.</li>
+      <li>According to Google’s ML Kit data disclosure, ML Kit may collect and send to Google: device information (manufacturer, model, operating system version and build, available machine learning accelerators), app information (package name and version), performance metrics such as latency, event types (such as feature initialisation, model download and detection) and a per-installation identifier, for diagnostics and usage analytics. Google states that this data is encrypted in transit and is not transferred to third parties. Photos are not among the items Google lists.</li>
+      <li>Foreclock itself has no internet permission and sends nothing. Google Play services, which has its own network access, delivers the pets-and-objects model and is covered by Google’s privacy policy.</li>
+      <li>Sources: <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+    </ul>
+
+    <h2>Information read on the device</h2>
+    <ul>
+      <li>Motion sensor: while parallax is on and the design is visible, Foreclock reads the phone’s rotation sensor to move the layers. Readings are used immediately and never stored.</li>
+      <li>Do Not Disturb, dark theme and the time: read only to switch designs automatically, if you set such rules.</li>
+      <li>Battery level and next alarm: read only if you turn them on in a design, to display them. Only the alarm’s time is shown, never its label.</li>
+      <li>None of this information leaves your device.</li>
+    </ul>
+
+    <h2>Lock screen and unlocking</h2>
+    <p>Foreclock never asks for, reads or stores your PIN, pattern, password or biometric data. It does not use accessibility services, deceptive overlays or root access. Display mode stays above the lock screen only until you swipe up, and unlocking is always handled by Android.</p>
+
+    <h2>Permissions</h2>
+    <p>Foreclock requests a single Android permission, “Set wallpaper”, to apply your design as a static wallpaper. You confirm a live wallpaper yourself in Android’s own wallpaper preview.</p>
+
+    <h2>Children</h2>
+    <p>Foreclock is a general-audience app. It does not collect personal data from anyone, including children.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published on this page with a new effective date.</p>
+  </article>
+
+  <article class="doc" lang="fr">
+    <h1>Politique de confidentialité</h1>
+    <p class="dim">Foreclock pour Android · En vigueur le 14 décembre 2026</p>
+    <p class="summary">En bref : Foreclock ne collecte pas vos données personnelles. Vos photos sont traitées et conservées uniquement sur votre appareil, l’application n’a pas l’autorisation d’accéder à Internet, et il n’y a ni compte, ni publicité, ni mesure d’audience. La seule exception est ML Kit de Google, décrit ci-dessous, que Google peut utiliser pour transmettre des diagnostics.</p>
+
+    <h2>Responsable</h2>
+    <p>Foreclock est publié sur Google Play par son développeur. Pour toute question sur cette politique ou sur vos données, écrivez à <a href="mailto:delprudence.dev@gmail.com">delprudence.dev@gmail.com</a>.</p>
+
+    <h2>Les photos que vous choisissez</h2>
+    <ul>
+      <li>Vous choisissez vos photos avec le sélecteur de photos du système Android. Foreclock ne reçoit que les photos sélectionnées et ne voit pas le reste de votre galerie.</li>
+      <li>Pour chaque design, Foreclock conserve sur votre appareil une copie de la photo réduite à 2560 pixels au plus, le contour du sujet, une version de l’arrière-plan sans le sujet, et vos réglages. Ces fichiers se trouvent dans le stockage privé de l’application, que les autres applications ne peuvent pas lire.</li>
+      <li>Foreclock n’envoie jamais ces fichiers. Ils sont supprimés quand vous supprimez le design, effacez les données de l’application ou désinstallez Foreclock.</li>
+      <li>Les données de Foreclock sont exclues des sauvegardes Android dans le cloud et des transferts d’un appareil à l’autre.</li>
+    </ul>
+
+    <h2>Détection du sujet avec ML Kit de Google</h2>
+    <ul>
+      <li>Pour trouver le sujet d’une photo, Foreclock utilise ML Kit de Google sur votre appareil : un modèle pour les personnes intégré à l’application et, quand les services Google Play sont disponibles, un modèle pour les personnes, les animaux et les objets que les services Google Play téléchargent et fournissent. L’analyse s’effectue sur votre appareil.</li>
+      <li>Selon la page de Google sur les données de ML Kit, ML Kit peut collecter et envoyer à Google : des informations sur l’appareil (fabricant, modèle, version et build du système, accélérateurs d’apprentissage automatique disponibles), des informations sur l’application (nom du paquet et version), des mesures de performance comme la latence, des types d’événements (initialisation d’une fonction, téléchargement d’un modèle, détection…) et un identifiant propre à l’installation, à des fins de diagnostic et de statistiques d’utilisation. Google indique que ces données sont chiffrées pendant leur transfert et ne sont pas transmises à des tiers. Les photos ne figurent pas parmi les éléments listés par Google.</li>
+      <li>Foreclock lui-même n’a pas l’autorisation d’accéder à Internet et n’envoie rien. Les services Google Play, qui disposent de leur propre accès au réseau, fournissent le modèle pour les animaux et les objets et relèvent de la politique de confidentialité de Google.</li>
+      <li>Sources : <a href="https://developers.google.com/ml-kit/android-data-disclosure">page de Google sur les données de ML Kit</a> et <a href="https://policies.google.com/privacy">règles de confidentialité de Google</a>.</li>
+    </ul>
+
+    <h2>Informations lues sur l’appareil</h2>
+    <ul>
+      <li>Capteur de mouvement : quand la parallaxe est activée et que le design est visible, Foreclock lit le capteur de rotation du téléphone pour déplacer les calques. Les mesures sont utilisées immédiatement et jamais conservées.</li>
+      <li>Ne pas déranger, thème sombre et heure : lus uniquement pour changer de design automatiquement, si vous avez défini de telles règles.</li>
+      <li>Niveau de batterie et prochaine alarme : lus uniquement si vous les activez dans un design, pour les afficher. Seule l’heure de l’alarme est affichée, jamais son nom.</li>
+      <li>Aucune de ces informations ne quitte votre appareil.</li>
+    </ul>
+
+    <h2>Écran de verrouillage et déverrouillage</h2>
+    <p>Foreclock ne demande, ne lit et ne conserve jamais votre code, schéma, mot de passe ou donnée biométrique. Il n’utilise ni service d’accessibilité, ni superposition trompeuse, ni accès root. Le mode affichage reste au-dessus de l’écran de verrouillage seulement jusqu’à ce que vous balayiez vers le haut, et le déverrouillage est toujours géré par Android.</p>
+
+    <h2>Autorisations</h2>
+    <p>Foreclock demande une seule autorisation Android, « Définir le fond d’écran », pour appliquer votre design en fond d’écran fixe. Vous confirmez vous-même un fond d’écran animé dans l’aperçu de fond d’écran d’Android.</p>
+
+    <h2>Enfants</h2>
+    <p>Foreclock s’adresse à tous les publics. Il ne collecte de données personnelles auprès de personne, y compris des enfants.</p>
+
+    <h2>Modifications</h2>
+    <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date d’entrée en vigueur.</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="index.html"><span lang="en">Back to Foreclock</span><span lang="fr">Retour à Foreclock</span></a>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
