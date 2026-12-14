@@ -8,6 +8,13 @@
     root.classList.toggle('fr', lang === 'fr');
     root.lang = lang;
     if (titles[lang]) document.title = titles[lang];
+    // Screenshots: the HTML has the English ones; French ones are named in data-src-fr.
+    document.querySelectorAll('img[data-src-fr]').forEach((img) => {
+      if (!img.dataset.srcEn) { img.dataset.srcEn = img.getAttribute('src'); img.dataset.altEn = img.alt; }
+      const fr = lang === 'fr';
+      img.src = fr ? img.dataset.srcFr : img.dataset.srcEn;
+      img.alt = fr ? img.dataset.altFr : img.dataset.altEn;
+    });
     if (button) {
       button.textContent = lang === 'fr' ? 'English' : 'Français';
       button.setAttribute('aria-label', lang === 'fr' ? 'Read this page in English' : 'Lire cette page en français');
